@@ -7,10 +7,10 @@ STAVAG is a method that identify directionally variable genes (DVGs) and tempora
 For detailed usage, please refer to [STAVAG-Documentation](https://stavag-tutorial.readthedocs.io/en/latest/index.html).
 
 ## Prerequisites
-It is recommended to use a Python version  `3.9`.
+It is recommended to use a Python version  `3.12`.
 * set up conda environment for STAVAG:
 ```
-conda create -n STAVAG python==3.9
+conda create -n STAVAG python==3.12
 ```
 * activate STAVAG from shell:
 ```
